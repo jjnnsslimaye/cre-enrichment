@@ -1,0 +1,46 @@
+# Environment and secrets
+.env
+*.env
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Large data files
+*.json
+!requirements.json
+*.csv
+*.xlsx
+
+# Logs
+*.log
+
+# Checkpoints
+checkpoint_*.json
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test outputs
+test_*.json
+sample_*.json
+sample_*.txt
+
+# Enriched outputs
+enriched_*.json
